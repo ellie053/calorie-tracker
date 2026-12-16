@@ -1,4 +1,4 @@
-const CACHE_NAME = "calorie-tracker-v10";
+const CACHE_NAME = "calorie-tracker-v11";
 const APP_FILES = [
  "./",
  "./index.html",
